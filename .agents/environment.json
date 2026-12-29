@@ -1,0 +1,3 @@
+{
+  "install": "bash video-engine/setup.sh"
+}

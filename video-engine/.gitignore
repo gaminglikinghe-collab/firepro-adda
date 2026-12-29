@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.cache/
+out/
+tmp/
+build/
+generated/
+*.log
+.hyperframes/

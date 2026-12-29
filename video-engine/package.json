@@ -1,0 +1,21 @@
+{
+  "name": "firepro-adda-video-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FirePro Adda programmatic video engine using HyperFrames, FFmpeg, faster-whisper, and Edge TTS.",
+  "type": "module",
+  "scripts": {
+    "setup": "./setup.sh",
+    "doctor": "hyperframes doctor",
+    "lint": "hyperframes lint compositions/promo-vertical",
+    "preview": "hyperframes preview compositions/promo-vertical",
+    "render:promo": "hyperframes render compositions/promo-vertical --output out/promo-silent.mp4",
+    "pipeline": "node scripts/pipeline.mjs",
+    "pipeline:sample": "node scripts/pipeline.mjs --script-file assets/scripts/sunday-cup-promo.txt --out out/sunday-cup-promo.mp4",
+    "tts": ".venv/bin/python scripts/tts.py",
+    "transcribe": ".venv/bin/python scripts/transcribe.py"
+  },
+  "dependencies": {
+    "hyperframes": "^0.10.81"
+  }
+}
